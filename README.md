@@ -1,72 +1,22 @@
-<div align="center">
+# Hi, I’m DonaldEpstein 👋
 
-# 💬 PlainChat
+I’m a developer who likes trying out new innovations.
 
-**A clean, popup-free chat interface powered by the OpenAI API.**
+## 🔭 What I’m working on
 
-![Status](https://img.shields.io/badge/status-in%20development-orange?style=for-the-badge)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs)
-![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)
+- **AI chat app**: a website that uses the OpenAI API
 
-[Features](#-features) • [Quick start](#-quick-start) • [Configuration](#-configuration) • [Contributing](#-contributing)
+## 🌱 What I’m learning
 
-</div>
+- Roblox Luau
+- Python
 
----
+## 🛠️ Tools
 
-## ✨ Why PlainChat?
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 
-Just you and the conversation. No upsell banners, no popups, no clutter.
+## 📫 Reach me
 
-## 🚀 Features
-
-- [ ] ⚡ Streaming responses
-- [ ] 🗂️ Saved chat history
-- [ ] 📝 Markdown and code highlighting
-- [ ] 📎 File and image uploads
-- [ ] 🔍 Web search
-- [ ] 🎨 Image generation
-- [ ] 🌗 Light and dark mode
-
-## 🏁 Quick start
-
-You'll need [Node.js](https://nodejs.org) (current LTS) and an [OpenAI API key](https://platform.openai.com/api-keys).
-
-```bash
-git clone https://github.com/YOUR_USERNAME/plainchat.git
-cd plainchat
-npm install
-cp .env.example .env.local
-npm run dev
-```
-
-Then open [http://localhost:3000](http://localhost:3000).
-
-## 🔧 Configuration
-
-Add these to `.env.local`:
-
-| Variable | Description |
-| --- | --- |
-| `OPENAI_API_KEY` | Your secret API key |
-| `OPENAI_MODEL` | The model to use for replies |
-
-> [!WARNING]
-> Keep your API key on the server. Never commit it or expose it in browser code.
-
-> [!NOTE]
-> API usage is billed by OpenAI. If you host this publicly, add authentication and rate limits.
-
-## 🤝 Contributing
-
-Issues and pull requests are welcome. For larger changes, please open an issue first.
-
-## 📄 License
-
-Released under the [MIT License](LICENSE).
-
----
-
-<div align="center">
-<sub>Not affiliated with or endorsed by OpenAI.</sub>
-</div>
+- No, do not reach out to me
