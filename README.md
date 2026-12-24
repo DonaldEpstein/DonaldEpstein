@@ -5,6 +5,7 @@ I’m a developer who likes trying out new innovations.
 ## 🔭 What I’m working on
 
 - **AI chat app**: a website that uses the OpenAI API
+- **Roblox games**: realistic environments instead of AI slop
 
 ## 🌱 What I’m learning
 
