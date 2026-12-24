@@ -8,16 +8,15 @@ I’m a developer who likes trying out new innovations.
 
 ## 🌱 What I’m learning
 
-- Roblox Luau
-- Python
+- ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+- ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
 
 ## 🛠️ Tools
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+![Rasberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=Raspberry%20Pi&logoColor=white)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-
-## 🏅 Credly badges
+## 🏅 Credly Badges
 
 <!-- START_CREDLY_BADGES -->
 <a href="https://www.credly.com/badges/4702591c-44c5-41d1-a46d-1d0e879b9967"><img src="https://wsrv.nl/?url=https://images.credly.com/images/b40db465-587f-45eb-a854-af8630a630e7/blob" alt="Credly Badge" width="100"/></a>
