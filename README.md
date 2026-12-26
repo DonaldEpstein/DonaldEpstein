@@ -20,6 +20,8 @@ I’m a developer who likes trying out new innovations.
 ## 🏅 Credly Badges
 
 <!-- START_CREDLY_BADGES -->
+<a href="https://www.credly.com/badges/1472ea8b-effc-400d-8640-2ad0c610f887"><img src="https://wsrv.nl/?url=https://images.credly.com/images/29e7c859-4719-4081-a12f-6bdc073a43d2/image.png" alt="Credly Badge" width="100"/></a>
+<a href="https://www.credly.com/badges/dadf61cc-5df8-4f1d-bd91-dcccdf337718"><img src="https://wsrv.nl/?url=https://images.credly.com/images/9835a120-6adb-492f-88f5-dbf62df300b6/image.png" alt="Credly Badge" width="100"/></a>
 <a href="https://www.credly.com/badges/4702591c-44c5-41d1-a46d-1d0e879b9967"><img src="https://wsrv.nl/?url=https://images.credly.com/images/b40db465-587f-45eb-a854-af8630a630e7/blob" alt="Credly Badge" width="100"/></a>
 <a href="https://www.credly.com/badges/067b9545-1252-4030-9ea5-a9ac1c70f444"><img src="https://wsrv.nl/?url=https://images.credly.com/images/0c1c6eed-818c-4f78-bfaa-7ea8704c863a/image.png" alt="Credly Badge" width="100"/></a>
 <a href="https://www.credly.com/badges/a6aa56c2-36af-4458-8b18-d16f373f131e"><img src="https://wsrv.nl/?url=https://images.credly.com/images/4a2ec756-53d8-465e-9706-26d00f4c587f/BadgeEmblem_DigitalLiteracy.png" alt="Credly Badge" width="100"/></a>
