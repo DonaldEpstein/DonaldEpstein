@@ -20,6 +20,7 @@ I’m a developer who likes trying out new innovations.
 ## 🏅 Credly Badges
 
 <!-- START_CREDLY_BADGES -->
+<a href="https://www.credly.com/badges/5ca32623-0e6b-48a2-8d3b-f14f1bf4c612"><img src="https://wsrv.nl/?url=https://images.credly.com/images/19e742ef-13be-4d26-87ed-ac8f5fd0643c/image.png" alt="Credly Badge" width="100"/></a>
 <a href="https://www.credly.com/badges/8086ef8d-de42-470d-b4d1-20b03bd6640c"><img src="https://wsrv.nl/?url=https://images.credly.com/images/5f63762f-9938-4a04-9c18-98ce1ded238f/blob" alt="Credly Badge" width="100"/></a>
 <a href="https://www.credly.com/badges/5f5f8277-0b9a-4135-b699-aa81c14cf8df"><img src="https://wsrv.nl/?url=https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Credly Badge" width="100"/></a>
 <a href="https://www.credly.com/badges/1472ea8b-effc-400d-8640-2ad0c610f887"><img src="https://wsrv.nl/?url=https://images.credly.com/images/29e7c859-4719-4081-a12f-6bdc073a43d2/image.png" alt="Credly Badge" width="100"/></a>
